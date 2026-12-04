@@ -7,9 +7,9 @@ Gosto de entender como as coisas funcionam e o motivo por trás do que é visto.
 
 ### Onde estou agora
 
-- **Co-founder & CTO no [Swaay](https://swaayhub.com):** plataforma para lojas de e-commerce trabalharem com creators. Campanhas, cupons, comissões e pagamentos num lugar só, com app do creator na App Store.
-- **Head de Desenvolvimento e IA na [Neres Brasil](https://neresbrasil.com.br):** montei do zero a área de tecnologia. Sistemas internos que juntam vendas, mídia e finanças, com cada número conferido contra a fonte.
-- **Fundador da JET Digital:** IA aplicada à operação. Parte do método é aberta no [JET Skills](https://github.com/jertczxk/jet-skills).
+- **Co-founder & CTO no [Swaay](https://swaayhub.com):** plataforma para lojas de e-commerce trabalharem com creators. Todo o ciclo de creator marketing: Encontrar, criar campanhas, cupons, comissões e pagamentos num lugar só.
+- **Head de Desenvolvimento e IA na [Neres Brasil](https://neresbrasil.com.br):** Estruturei do zero a área de tecnologia. Sistemas internos que juntam vendas, mídia e finanças, com cada número conferido contra a fonte.
+- **Fundador da JET Digital:** IA aplicada à operação. Um pouco do que uso está em [JET Skills](https://github.com/jertczxk/jet-skills).
 
 ### Como eu trabalho
 
@@ -20,16 +20,16 @@ Número que bate com o extrato. IA com escopo. Sistema que não falha em silênc
 ### Stack
 
 **Produto e front-end**
-`TypeScript` `Next.js` `React` `React Native` `Expo` `Tailwind CSS` `Motion` `GSAP` `Radix UI` `Recharts`
+`TypeScript` `Next.js` `React` `React Native` `Expo` `Tailwind CSS` `Motion` `GSAP`
 
 **Back-end e dados**
 `Node.js` `PostgreSQL` `Drizzle ORM` `Supabase` `Better Auth` `Zod` `GraphQL` `S3` `Web Push`
 
 **IA e agentes**
-`Claude` `Claude Code` `OpenAI` `Codex` `Gemini` `OpenRouter` `MCP` `Apify` `Firecrawl`
+`Claude Code` `Codex` `Antigravity` `OpenBot`
 
 **Infraestrutura**
-`Docker` `Coolify` `Linux` `Cloudflare` `Tailscale` `Vercel` `GitHub Actions`
+`Docker` `Coolify` `Cloudflare` `Tailscale` `Vercel` `GitHub Actions`
 
 **Qualidade e observabilidade**
 `Vitest` `Playwright` `Testing Library` `Sentry` `PostHog` `OpenTelemetry`
