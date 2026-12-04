@@ -3,7 +3,7 @@
 Construo aplicativos e escalo empresas com IA e dados.
 Belo Horizonte, MG.
 
-Gosto de sistemas: entender como as engrenagens funcionam e o motivo por trás do que se vê. Curioso com tecnologia desde pequeno.
+Gosto de entender como as coisas funcionam e o motivo por trás do que é visto.
 
 ### Onde estou agora
 
