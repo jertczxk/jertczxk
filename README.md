@@ -1,4 +1,4 @@
-## João Gabriel Jertczuk
+## João Gabriel Jertczuk 🦇
 
 Construo aplicativos e escalo empresas com IA e dados.
 Belo Horizonte, MG.
@@ -45,5 +45,3 @@ Número que bate com o extrato. IA com escopo. Sistema que não falha em silênc
 Corro meia maratona, treino na academia e comecei a jogar tênis.
 
 [LinkedIn](https://www.linkedin.com/in/jertczukj) · [Instagram](https://instagram.com/joaog.jertczuk)
-
-🦇
