@@ -3,6 +3,8 @@
 Construo aplicativos e escalo empresas com IA e dados.
 Belo Horizonte, MG.
 
+Gosto de sistemas: entender como as engrenagens funcionam e o motivo por trás do que se vê. Curioso com tecnologia desde pequeno.
+
 ### Onde estou agora
 
 - **Co-founder & CTO no [Swaay](https://swaayhub.com):** plataforma para lojas de e-commerce trabalharem com creators. Campanhas, cupons, comissões e pagamentos num lugar só, com app do creator na App Store.
@@ -38,6 +40,10 @@ Número que bate com o extrato. IA com escopo. Sistema que não falha em silênc
 **Gestão e design**
 `Linear` `Figma` `Obsidian`
 
-### Onde me achar
+### Fora do código
+
+Corro meia maratona, treino na academia e comecei a jogar tênis.
 
 [LinkedIn](https://www.linkedin.com/in/jertczukj) · [Instagram](https://instagram.com/joaog.jertczuk)
+
+🦇
